@@ -635,3 +635,268 @@ MOBILE
     }
 
 }
+
+
+/*=========================================
+RESPONSIVE DESIGN — PRODUCTS PAGE
+=========================================*/
+
+/* TABLETS */
+@media (max-width: 1024px){
+
+    section{
+        padding:70px 5%;
+    }
+
+    .hero-content h1{
+        font-size:58px;
+    }
+
+    .about-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .contact-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .product-gallery{
+        grid-template-columns:repeat(3,1fr);
+        gap:18px;
+    }
+
+    #hero.products-hero .hero-content h1{
+        font-size:64px;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+
+    section{
+        padding:60px 5%;
+    }
+
+    .navbar{
+        padding:12px 4%;
+    }
+
+    .navbar ul{
+        gap:12px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .navbar ul li a{
+        font-size:12px;
+    }
+
+    .logo span{
+        font-size:15px;
+    }
+
+    #hero{
+        min-height:100svh;
+        height:auto;
+        padding:100px 5% 50px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+        letter-spacing:1px;
+    }
+
+    .hero-content h3{
+        font-size:20px;
+        margin:18px 0;
+    }
+
+    .hero-content p{
+        font-size:15px;
+        line-height:1.7;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        padding:13px 28px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .product-card{
+        width:250px;
+        min-width:250px;
+    }
+
+    .product-card img{
+        height:260px;
+    }
+
+    .why-grid{
+        grid-template-columns:1fr;
+    }
+
+    .why-card{
+        height:300px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+        grid-auto-rows:160px;
+        gap:12px;
+    }
+
+    .gallery-item.tall,
+    .gallery-item.wide{
+        grid-column:auto;
+        grid-row:auto;
+    }
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact-box{
+        padding:30px 20px;
+    }
+
+    .timeline{
+        flex-direction:column;
+    }
+
+    .line{
+        width:4px;
+        height:45px;
+    }
+
+    .social-icons{
+        gap:15px;
+    }
+
+    .social-icons a{
+        width:50px;
+        height:50px;
+        font-size:22px;
+    }
+
+    #hero.products-hero{
+        min-height:100svh;
+        height:auto;
+        padding-top:100px;
+    }
+
+    #hero.products-hero .hero-content h1{
+        font-size:42px;
+    }
+
+    #hero.products-hero .hero-content h3{
+        font-size:20px;
+    }
+
+    #hero.products-hero .hero-content p{
+        font-size:15px;
+    }
+
+    .product-category{
+        padding:60px 5%;
+    }
+
+    .category-heading{
+        margin-bottom:35px;
+    }
+
+    .category-heading h2{
+        font-size:32px;
+    }
+
+    .category-heading p{
+        font-size:14px;
+    }
+
+    .product-gallery{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:12px;
+    }
+
+    .gallery-card{
+        border-radius:12px;
+    }
+
+    .product-directory-inner{
+        gap:25px;
+    }
+
+    .product-directory a{
+        font-size:12px;
+    }
+
+    footer{
+        font-size:13px;
+        margin-top:40px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px){
+
+    .navbar ul{
+        gap:9px;
+    }
+
+    .navbar ul li a{
+        font-size:11px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    #hero.products-hero .hero-content h1{
+        font-size:36px;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+    .product-gallery{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr;
+        grid-auto-rows:220px;
+    }
+
+    .gallery-card{
+        border-radius:10px;
+    }
+
+    .category-heading h2{
+        font-size:29px;
+    }
+
+    .contact-box h3{
+        font-size:24px;
+    }
+
+}
