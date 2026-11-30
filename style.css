@@ -1275,3 +1275,397 @@ display:none;
 }
 
 }
+
+
+/*=========================================
+RESPONSIVE DESIGN — MAIN WEBSITE
+=========================================*/
+
+/* TABLET */
+@media (max-width: 1024px){
+
+    section{
+        padding:70px 5%;
+    }
+
+    .navbar{
+        padding:12px 4%;
+    }
+
+    .navbar ul{
+        gap:18px;
+    }
+
+    .hero-content{
+        padding:0 5%;
+    }
+
+    .hero-content h1{
+        font-size:58px;
+    }
+
+    .hero-content h3{
+        font-size:23px;
+    }
+
+    .about-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .why-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gallery-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .contact-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .timeline{
+        justify-content:center;
+        gap:25px;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 768px){
+
+    section{
+        padding:55px 5%;
+    }
+
+    /* NAVBAR */
+
+    .navbar{
+        flex-direction:column;
+        gap:12px;
+        padding:12px 4%;
+    }
+
+    .logo{
+        justify-content:center;
+    }
+
+    .logo img{
+        width:40px;
+    }
+
+    .logo span{
+        display:block;
+        font-size:16px;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:12px;
+    }
+
+    .navbar ul li a{
+        font-size:12px;
+    }
+
+    /* HERO */
+
+    #hero{
+        min-height:100svh;
+        height:auto;
+        padding:140px 5% 60px;
+    }
+
+    .hero-content{
+        width:100%;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+        letter-spacing:1px;
+    }
+
+    .hero-content h3{
+        font-size:20px;
+        margin:18px 0;
+    }
+
+    .hero-content p{
+        font-size:15px;
+        line-height:1.7;
+        margin-bottom:30px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        padding:13px 28px;
+    }
+
+    /* SECTION HEADINGS */
+
+    .section-title{
+        margin-bottom:40px;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .section-title p{
+        font-size:14px;
+    }
+
+    /* ABOUT */
+
+    .about-grid{
+        grid-template-columns:1fr;
+        gap:18px;
+    }
+
+    .about-card{
+        padding:28px 20px;
+    }
+
+    /* PRODUCTS */
+
+    .product-card{
+        width:250px;
+        min-width:250px;
+    }
+
+    .product-card img{
+        height:260px;
+    }
+
+    .product-info{
+        padding:20px;
+    }
+
+    .product-info h3{
+        font-size:26px;
+    }
+
+    /* WHY VAI */
+
+    #why{
+        padding-top:35px;
+        padding-bottom:35px;
+    }
+
+    .why-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .why-card{
+        height:300px;
+    }
+
+    .why-overlay{
+        padding:20px;
+        transform:translateY(0);
+        background:rgba(93,105,115,.82);
+    }
+
+    .why-overlay h3{
+        font-size:25px;
+    }
+
+    .why-overlay p{
+        font-size:13px;
+    }
+
+    /* PROCESS */
+
+    .timeline{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .circle{
+        width:75px;
+        height:75px;
+        font-size:28px;
+    }
+
+    .line{
+        width:4px;
+        height:40px;
+    }
+
+    .timeline-step h3{
+        font-size:16px;
+    }
+
+    /* INDUSTRIES */
+
+    .industry-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .industry-card{
+        height:280px;
+    }
+
+    .industry-overlay{
+        opacity:1;
+        background:rgba(207,110,108,.65);
+    }
+
+    .industry-overlay h3{
+        font-size:25px;
+    }
+
+    /* GALLERY */
+
+    .gallery-grid{
+        grid-template-columns:repeat(2,1fr);
+        grid-auto-rows:160px;
+        gap:12px;
+    }
+
+    .gallery-item.tall,
+    .gallery-item.wide{
+        grid-column:auto;
+        grid-row:auto;
+    }
+
+    /* CERTIFICATES */
+
+    .certificate-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .certificate-card{
+        height:230px;
+    }
+
+    .certificate-front h3{
+        font-size:21px;
+        text-align:center;
+    }
+
+    .certificate-front i{
+        font-size:42px;
+    }
+
+    /* CONTACT */
+
+    .contact-container{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .contact-box{
+        padding:30px 20px;
+    }
+
+    .contact-box h3{
+        font-size:25px;
+    }
+
+    .contact-box i{
+        font-size:34px;
+    }
+
+    .contact-btn{
+        padding:12px 25px;
+    }
+
+    /* SOCIAL */
+
+    .social-section{
+        margin-top:40px;
+    }
+
+    .social-section h3{
+        font-size:27px;
+    }
+
+    .social-icons{
+        gap:15px;
+    }
+
+    .social-icons a{
+        width:52px;
+        height:52px;
+        font-size:22px;
+    }
+
+    /* FOOTER */
+
+    footer{
+        margin-top:40px;
+        font-size:13px;
+        padding:15px;
+    }
+
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px){
+
+    .navbar{
+        gap:10px;
+    }
+
+    .navbar ul{
+        gap:9px;
+    }
+
+    .navbar ul li a{
+        font-size:11px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content h3{
+        font-size:18px;
+    }
+
+    .hero-content p{
+        font-size:14px;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+    .product-card{
+        width:230px;
+        min-width:230px;
+    }
+
+    .why-card{
+        height:270px;
+    }
+
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+        grid-auto-rows:140px;
+    }
+
+    .certificate-grid{
+        grid-template-columns:1fr;
+    }
+
+    .certificate-card{
+        height:280px;
+    }
+
+    .contact-box{
+        padding:25px 15px;
+    }
+
+}
